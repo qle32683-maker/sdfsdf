@@ -1,0 +1,23 @@
+RewriteEngine On
+RewriteBase /moi/
+
+# Redirect index.php to the root path /moi/
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,9}\ /moi/index\.php [NC]
+RewriteRule ^index\.php$ /moi/ [R=301,L]
+
+# Prevent resolving direct paths like img/, css/ or existing files
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+# Phu kien custom page
+RewriteRule ^phu-kien/?$ phu-kien.php [L,QSA]
+
+# Cart custom page
+RewriteRule ^gio-hang/?$ cart.php [L,QSA]
+
+# Category routing (1 path seg: /dien-thoai)
+RewriteRule ^([a-zA-Z0-9_-]+)/?$ category.php?cat_slug=$1 [L,QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+# Detail routing (2 path segs: /dien-thoai/iphone-15-pro-max)
+RewriteRule ^([a-zA-Z0-9_-]+)/([a-zA-Z0-9_-]+)/?$ detail.php?cat_slug=$1&slug=$2 [L,QSA]

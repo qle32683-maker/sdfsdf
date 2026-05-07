@@ -1,0 +1,343 @@
+/* ===== CSS TRANG CHI TIẾT SẢN PHẨM (detail.php) ===== */
+
+.detail-body {
+    background: #fff;
+    padding-bottom: 50px;
+}
+
+.breadcrumb {
+    padding: 15px 0;
+    font-size: 14px;
+    color: #288ad6;
+}
+
+.breadcrumb span {
+    color: #999;
+    margin: 0 5px;
+}
+
+.dt-title-box {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.dt-title {
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
+
+.dt-rating {
+    margin-left: 20px;
+    color: #f59e0b;
+    font-size: 14px;
+}
+
+.dt-rating span {
+    color: #288ad6;
+    margin-left: 8px;
+    cursor: pointer;
+}
+
+/* Biến Grid 2 Cột */
+.dt-grid {
+    display: grid;
+    grid-template-columns: 7fr 5fr;
+    gap: 30px;
+}
+
+/* === Cột Trái === */
+.dt-left {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.dt-gallery {
+    border: 1px solid #f0f0f0;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+}
+
+.dt-main-img {
+    width: 80%;
+    max-height: 400px;
+    object-fit: contain;
+}
+
+.gal-arrows {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100%;
+    left: 0;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.gal-arrows i {
+    font-size: 24px;
+    color: #ccc;
+    cursor: pointer;
+}
+
+.gal-arrows i:hover {
+    color: #888;
+}
+
+.gal-thumbs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.gal-thumbs img {
+    width: 50px;
+    height: 50px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    cursor: pointer;
+    padding: 3px;
+}
+
+.gal-thumbs img.active {
+    border-color: #d70018;
+}
+
+.dt-policy {
+    border: 1px solid #f0f0f0;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.dt-policy-title {
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.dt-policy-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    font-size: 14px;
+    color: #333;
+}
+
+.dt-policy-item {
+    display: flex;
+    gap: 10px;
+}
+
+.dt-policy-item i {
+    color: #288ad6;
+    font-size: 18px;
+    margin-top: 2px;
+}
+
+/* === Cột Phải === */
+.dt-right {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.dt-options {
+    display: flex;
+    gap: 10px;
+}
+
+.opt-box {
+    border: 1px solid #ddd;
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-size: 13px;
+    cursor: pointer;
+    color: #333;
+}
+
+.opt-box.active {
+    border-color: #288ad6;
+    color: #288ad6;
+    font-weight: bold;
+}
+
+.opt-color {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.opt-color span {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    border: 1px solid #ccc;
+}
+
+/* Flash Sale Box */
+.fs-detail-box {
+    background: #d82a29;
+    border-radius: 8px;
+    overflow: hidden;
+    color: white;
+}
+
+.fs-d-header {
+    background: #ffaa00;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.fs-d-header span {
+    font-size: 14px;
+    font-weight: bold;
+    color: #d82a29;
+}
+
+.cd-timer-mini span {
+    background: #000;
+    color: #fff;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.fs-d-price-body {
+    padding: 15px;
+    background: #d82a29;
+}
+
+.fs-d-price {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.fs-d-old {
+    text-decoration: line-through;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 16px;
+}
+
+.fs-d-progress {
+    background: rgba(0, 0, 0, 0.2);
+    height: 20px;
+    border-radius: 10px;
+    margin-top: 10px;
+    position: relative;
+}
+
+.fs-d-fill {
+    background: #ffaa00;
+    width: 80%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.fs-d-ptext {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Khuyến mãi Box */
+.promo-box {
+    border: 1px solid #f0f0f0;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.promo-title {
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.promo-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 14px;
+}
+
+.promo-list li {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.promo-list i {
+    color: #28a745;
+    margin-top: 3px;
+}
+
+/* Buy buttons */
+.btn-buy {
+    background: #fd6e1d;
+    background: linear-gradient(180deg, #f59e0b, #fd6e1d);
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    padding: 15px;
+    cursor: pointer;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.btn-buy span {
+    display: block;
+    font-size: 13px;
+    font-weight: normal;
+    text-transform: none;
+    margin-top: 2px;
+}
+
+.btn-buy:hover {
+    background: linear-gradient(180deg, #fd6e1d, #d84a00);
+}
+
+.btn-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.btn-tragop {
+    background: #288ad6;
+    background: linear-gradient(180deg, #288ad6, #005be4);
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    cursor: pointer;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.btn-tragop span {
+    display: block;
+    font-size: 12px;
+    font-weight: normal;
+    text-transform: none;
+}
